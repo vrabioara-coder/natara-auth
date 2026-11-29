@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.natarahealth.natara",
       "sha256_cert_fingerprints": [
-        "16:9F:56:CD:3A:CF:36:67:C8:F7:BD:DB:FC:DE:33:EB:E1:91:E2:C9:75:9A:C0:E4:5B:C0:9A:7E:FB:02:C6:D5"
+        "16:9F:56:CD:3A:CF:36:67:C8:F7:BD:DB:FC:DE:33:EB:E1:91:E2:C9:75:9A:C0:E4:5B:C0:9A:7E:FB:02:C6:D5",
+        "42:84:26:09:B1:4E:51:DE:3D:3F:BC:A4:4E:B8:CB:95:A1:33:43:0F:69:1A:D5:C7:A7:4E:70:04:1F:45:13:EB"
       ]
     }
   }
